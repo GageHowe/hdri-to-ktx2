@@ -1,0 +1,15 @@
+[package]
+name = "hdri-to-ktx2"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[[bin]]
+name = "hdri-to-ktx2"
+path = "src/main.rs"
+
+[dependencies]
+image = { version = "0.25", features = ["hdr", "exr"] }
+clap = { version = "4", features = ["derive"] }
+byteorder = "1"
